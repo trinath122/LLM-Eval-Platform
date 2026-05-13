@@ -1,0 +1,15 @@
+model:
+  provider: groq
+  name: llama-3.1-8b-instant
+
+thresholds:
+  correctness: 0.7
+  groundedness: 0.7
+  relevance: 0.7
+
+benchmark:
+  path: data/benchmark.json
+  sample_size: 50
+
+reporting:
+  output_dir: reports/
